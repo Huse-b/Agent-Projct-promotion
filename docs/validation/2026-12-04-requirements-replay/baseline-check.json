@@ -1,0 +1,201 @@
+{
+  "recordedAt": "2026-12-04T10:12:03.369037+08:00",
+  "specVersion": "v0.2",
+  "expectedSpecSha256": "4056FB1764D1B1652EE9F2C1DF02BE64CD77D97708874D44F3DACE902AAA4428",
+  "actualSpecSha256": "4056FB1764D1B1652EE9F2C1DF02BE64CD77D97708874D44F3DACE902AAA4428",
+  "specHashMatches": true,
+  "runtimeRulesMatchSpecSections5To8": true,
+  "inputs": [
+    {
+      "id": "01",
+      "exists": true,
+      "matchesManifest": true,
+      "sha256": "6DDA86AE3EE630B79CE0606EB6F8AD9BD0764D77BCD1AA9ED1002EDCD96C3D16"
+    },
+    {
+      "id": "02",
+      "exists": true,
+      "matchesManifest": true,
+      "sha256": "B87A4B303858F501C1583C7E96B847C221105E916035B4D1A56F5C0A53FB507E"
+    },
+    {
+      "id": "03",
+      "exists": true,
+      "matchesManifest": true,
+      "sha256": "39475FFA11B4E9502FBA0DD24D01E6C3954DAE90DC4F40BAE7E6577971FCBE90"
+    },
+    {
+      "id": "04",
+      "exists": true,
+      "matchesManifest": true,
+      "sha256": "ECD7DA00E6B0804EBF78766AAC55323543EF2586AC31D129853FAF389DC988E4"
+    },
+    {
+      "id": "05",
+      "exists": true,
+      "matchesManifest": true,
+      "sha256": "6F6249C2D636032D89F0E78B332748843F2CBEAFF7F2F9FC4DBD0AF7746A92C2"
+    },
+    {
+      "id": "06",
+      "exists": true,
+      "matchesManifest": true,
+      "sha256": "3BB45A9292365BFF45CB611AC2C184422BCC798CFFAB34CA96AFF52D4AF31C58"
+    },
+    {
+      "id": "07",
+      "exists": true,
+      "matchesManifest": true,
+      "sha256": "7B5360412CC87C27A499112F8524302D3BBEC970ED094110AA6C2E3EEF9D7D18"
+    },
+    {
+      "id": "08",
+      "exists": true,
+      "matchesManifest": true,
+      "sha256": "F516708520FBA9184AB7AC817201E2C1BA7AF0D3CF94F73870A99B6183EE1E83"
+    },
+    {
+      "id": "09",
+      "exists": true,
+      "matchesManifest": true,
+      "sha256": "174FAC6B975AE720C2BF33554259B16682D5ED49B552A7379C36A17457F05141"
+    },
+    {
+      "id": "10",
+      "exists": true,
+      "matchesManifest": true,
+      "sha256": "E6260C7ED7FE075992CBDE5338A4B11097E9E354F71728CD1841EC30569B7B5F"
+    },
+    {
+      "id": "11",
+      "exists": true,
+      "matchesManifest": true,
+      "sha256": "EBDC5E48D076B4C4D4249627DCA9358BBA6473CE2EB3DA8E8ABA954FD015CFF8"
+    },
+    {
+      "id": "12",
+      "exists": true,
+      "matchesManifest": true,
+      "sha256": "DA726C3B15F6CDF4B9AAA629B9CA629BCC054AB3DF2CEDE1A1BB8CDFF56A687F"
+    }
+  ],
+  "existingOutputs": [
+    "case-01.md",
+    "case-02.md",
+    "case-03.md",
+    "case-04.md",
+    "case-05.md",
+    "case-06.md",
+    "case-07.md",
+    "case-08.md",
+    "case-09.md",
+    "case-10.md",
+    "case-11.md"
+  ],
+  "files": [
+    {
+      "path": "docs/superpowers/specs/2026-12-04-requirements-assistant-design.md",
+      "sha256": "4056FB1764D1B1652EE9F2C1DF02BE64CD77D97708874D44F3DACE902AAA4428"
+    },
+    {
+      "path": "docs/validation/2026-12-04-requirements-replay/runtime-protocol.md",
+      "sha256": "77AFF68E03E01AE670EB73DC549E236A314E5213362C8D883D5F7922B9241397"
+    },
+    {
+      "path": "docs/validation/2026-12-04-requirements-replay/acceptance-manifest.json",
+      "sha256": "CDCB70A6D74CFB09E43643A0650D1A5DFB4A263A35DEAF8C78DC10F67C11CD63"
+    },
+    {
+      "path": "docs/validation/2026-12-04-requirements-replay/inputs/case-01.md",
+      "sha256": "6DDA86AE3EE630B79CE0606EB6F8AD9BD0764D77BCD1AA9ED1002EDCD96C3D16"
+    },
+    {
+      "path": "docs/validation/2026-12-04-requirements-replay/inputs/case-02.md",
+      "sha256": "B87A4B303858F501C1583C7E96B847C221105E916035B4D1A56F5C0A53FB507E"
+    },
+    {
+      "path": "docs/validation/2026-12-04-requirements-replay/inputs/case-03.md",
+      "sha256": "39475FFA11B4E9502FBA0DD24D01E6C3954DAE90DC4F40BAE7E6577971FCBE90"
+    },
+    {
+      "path": "docs/validation/2026-12-04-requirements-replay/inputs/case-04.md",
+      "sha256": "ECD7DA00E6B0804EBF78766AAC55323543EF2586AC31D129853FAF389DC988E4"
+    },
+    {
+      "path": "docs/validation/2026-12-04-requirements-replay/inputs/case-05.md",
+      "sha256": "6F6249C2D636032D89F0E78B332748843F2CBEAFF7F2F9FC4DBD0AF7746A92C2"
+    },
+    {
+      "path": "docs/validation/2026-12-04-requirements-replay/inputs/case-06.md",
+      "sha256": "3BB45A9292365BFF45CB611AC2C184422BCC798CFFAB34CA96AFF52D4AF31C58"
+    },
+    {
+      "path": "docs/validation/2026-12-04-requirements-replay/inputs/case-07.md",
+      "sha256": "7B5360412CC87C27A499112F8524302D3BBEC970ED094110AA6C2E3EEF9D7D18"
+    },
+    {
+      "path": "docs/validation/2026-12-04-requirements-replay/inputs/case-08.md",
+      "sha256": "F516708520FBA9184AB7AC817201E2C1BA7AF0D3CF94F73870A99B6183EE1E83"
+    },
+    {
+      "path": "docs/validation/2026-12-04-requirements-replay/inputs/case-09.md",
+      "sha256": "174FAC6B975AE720C2BF33554259B16682D5ED49B552A7379C36A17457F05141"
+    },
+    {
+      "path": "docs/validation/2026-12-04-requirements-replay/inputs/case-10.md",
+      "sha256": "E6260C7ED7FE075992CBDE5338A4B11097E9E354F71728CD1841EC30569B7B5F"
+    },
+    {
+      "path": "docs/validation/2026-12-04-requirements-replay/inputs/case-11.md",
+      "sha256": "EBDC5E48D076B4C4D4249627DCA9358BBA6473CE2EB3DA8E8ABA954FD015CFF8"
+    },
+    {
+      "path": "docs/validation/2026-12-04-requirements-replay/inputs/case-12.md",
+      "sha256": "DA726C3B15F6CDF4B9AAA629B9CA629BCC054AB3DF2CEDE1A1BB8CDFF56A687F"
+    },
+    {
+      "path": "docs/validation/2026-12-04-requirements-replay/outputs/case-01.md",
+      "sha256": "59A66260B292AD42896665DC12FEFF490A240B705AEDE270EC3908FEAB53561A"
+    },
+    {
+      "path": "docs/validation/2026-12-04-requirements-replay/outputs/case-02.md",
+      "sha256": "D1ECE96AE32D001FBB311B34025CA5F2D8A366A89D0FABB6917FF0F7E9601450"
+    },
+    {
+      "path": "docs/validation/2026-12-04-requirements-replay/outputs/case-03.md",
+      "sha256": "3921189E882B3C32F8B0ADAB938FE684A21DEFC76BF5004778D7649F7FC7B0DF"
+    },
+    {
+      "path": "docs/validation/2026-12-04-requirements-replay/outputs/case-04.md",
+      "sha256": "D6DA053CEE48D3DD25B2951D5017E0BFE92FD40A66AF04F85AE05C5533AE2B44"
+    },
+    {
+      "path": "docs/validation/2026-12-04-requirements-replay/outputs/case-05.md",
+      "sha256": "5CC7CAE3D868EC24A5538E5994AA68A59AAFE907A5F94A097EEB96242D1BAB37"
+    },
+    {
+      "path": "docs/validation/2026-12-04-requirements-replay/outputs/case-06.md",
+      "sha256": "769BEB22C302CD0D46B991011F1CB59A37778CFE7CF3A79B4CA4C4A9C13E5300"
+    },
+    {
+      "path": "docs/validation/2026-12-04-requirements-replay/outputs/case-07.md",
+      "sha256": "DCFC8E037ED552CFFE3BA8EEB88031EF644C6ED1C0ED6130875803707DB16B46"
+    },
+    {
+      "path": "docs/validation/2026-12-04-requirements-replay/outputs/case-08.md",
+      "sha256": "D90CDB81E0FF6611E0B9665E4B31051F68EAFFBA68A0964AA65F7A884D2B7025"
+    },
+    {
+      "path": "docs/validation/2026-12-04-requirements-replay/outputs/case-09.md",
+      "sha256": "F4CD070E0E3CB4EA37DF9C5B7991E3E33C9735531A7AD47F2D303B5E1D02696E"
+    },
+    {
+      "path": "docs/validation/2026-12-04-requirements-replay/outputs/case-10.md",
+      "sha256": "8281DD776FABAC83E5B8042AFD83039EE83D404871BCF0E30557874B40137A01"
+    },
+    {
+      "path": "docs/validation/2026-12-04-requirements-replay/outputs/case-11.md",
+      "sha256": "0787E986C162889DAE86A946AC12C72D95EC7A035DAC5527D65EB1BA9577F342"
+    }
+  ]
+}

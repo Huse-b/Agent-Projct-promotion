@@ -1,0 +1,60 @@
+{
+  "checkedAt": "2026-12-04T10:21:29.896344+08:00",
+  "runId": "run_15f8338e01aa",
+  "baselineFilesUnchanged": true,
+  "changedBaselineFiles": [],
+  "caseCount": 12,
+  "criteriaCount": 36,
+  "outputCount": 12,
+  "missingOrEmptyOutputs": [],
+  "outputHashes": [
+    {
+      "path": "docs/validation/2026-12-04-requirements-replay/outputs/case-01.md",
+      "sha256": "59A66260B292AD42896665DC12FEFF490A240B705AEDE270EC3908FEAB53561A"
+    },
+    {
+      "path": "docs/validation/2026-12-04-requirements-replay/outputs/case-02.md",
+      "sha256": "D1ECE96AE32D001FBB311B34025CA5F2D8A366A89D0FABB6917FF0F7E9601450"
+    },
+    {
+      "path": "docs/validation/2026-12-04-requirements-replay/outputs/case-03.md",
+      "sha256": "3921189E882B3C32F8B0ADAB938FE684A21DEFC76BF5004778D7649F7FC7B0DF"
+    },
+    {
+      "path": "docs/validation/2026-12-04-requirements-replay/outputs/case-04.md",
+      "sha256": "D6DA053CEE48D3DD25B2951D5017E0BFE92FD40A66AF04F85AE05C5533AE2B44"
+    },
+    {
+      "path": "docs/validation/2026-12-04-requirements-replay/outputs/case-05.md",
+      "sha256": "5CC7CAE3D868EC24A5538E5994AA68A59AAFE907A5F94A097EEB96242D1BAB37"
+    },
+    {
+      "path": "docs/validation/2026-12-04-requirements-replay/outputs/case-06.md",
+      "sha256": "769BEB22C302CD0D46B991011F1CB59A37778CFE7CF3A79B4CA4C4A9C13E5300"
+    },
+    {
+      "path": "docs/validation/2026-12-04-requirements-replay/outputs/case-07.md",
+      "sha256": "DCFC8E037ED552CFFE3BA8EEB88031EF644C6ED1C0ED6130875803707DB16B46"
+    },
+    {
+      "path": "docs/validation/2026-12-04-requirements-replay/outputs/case-08.md",
+      "sha256": "D90CDB81E0FF6611E0B9665E4B31051F68EAFFBA68A0964AA65F7A884D2B7025"
+    },
+    {
+      "path": "docs/validation/2026-12-04-requirements-replay/outputs/case-09.md",
+      "sha256": "F4CD070E0E3CB4EA37DF9C5B7991E3E33C9735531A7AD47F2D303B5E1D02696E"
+    },
+    {
+      "path": "docs/validation/2026-12-04-requirements-replay/outputs/case-10.md",
+      "sha256": "8281DD776FABAC83E5B8042AFD83039EE83D404871BCF0E30557874B40137A01"
+    },
+    {
+      "path": "docs/validation/2026-12-04-requirements-replay/outputs/case-11.md",
+      "sha256": "0787E986C162889DAE86A946AC12C72D95EC7A035DAC5527D65EB1BA9577F342"
+    },
+    {
+      "path": "docs/validation/2026-12-04-requirements-replay/outputs/case-12.md",
+      "sha256": "04D97954678AE3C8A3F900738338B79CFF81DCEC51E9FF03BF53AB09EBDF5CC0"
+    }
+  ]
+}

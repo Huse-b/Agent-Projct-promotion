@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "kind": "new",
+  "state": "recommended",
+  "title": "个人阅读清单（虚构设计示例）",
+  "brief": "我需要在 Windows 电脑上维护个人阅读清单，记录标题、来源文字、未读/已读状态，能新增、按状态查看、标为已读、导出 UTF-8 CSV。只给我一个人用，最多 500 条。数据只保存在本地，不联网、不登录。电脑已装 Python 3.12 或更高版本，愿意使用命令行。首版不做自动抓取、推荐或同步。\n\n这是项目设计助手的虚构示例需求，用于展示设计记录与交接，不代表真实用户的业务确认。\n",
+  "revision": 2,
+  "created_at": "2026-12-07T01:16:23.977370+00:00",
+  "updated_at": "2026-12-07T01:16:24.436284+00:00",
+  "goal": "让单个使用者在本机维护至多 500 条阅读记录，并按未读/已读状态查看和导出。",
+  "boundaries": "交付案例的设计建议，不实现案例程序。首版包含新增、查看、标为已读和导出；不做联网、登录、自动抓取、内容推荐、多用户或同步。",
+  "constraints": [
+    {
+      "id": "L1",
+      "text": "数据只保存在本机，不联网、不登录。",
+      "claims": [
+        "C1"
+      ]
+    },
+    {
+      "id": "L2",
+      "text": "支持标题、来源文字、未读/已读，以及新增、按状态查看、标已读、导出 UTF-8 CSV。",
+      "claims": [
+        "C1"
+      ]
+    },
+    {
+      "id": "L3",
+      "text": "单人使用，至多 500 条，运行于已装 Python 3.12+ 的 Windows；接受命令行。",
+      "claims": [
+        "C1"
+      ]
+    },
+    {
+      "id": "L4",
+      "text": "首版不做自动抓取、推荐或同步。",
+      "claims": [
+        "C1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "我需要在 Windows 电脑上维护个人阅读清单，记录标题、来源文字、未读/已读状态，能新增、按状态查看、标为已读、导出 UTF-8 CSV。只给我一个人用，最多 500 条。数据只保存在本地，不联网、不登录。电脑已装 Python 3.12 或更高版本，愿意使用命令行。首版不做自动抓取、推荐或同步。\n\n这是项目设计助手的虚构示例需求，用于展示设计记录与交接，不代表真实用户的业务确认。\n",
+      "type": "user",
+      "reference": "record.json:brief；虚构示例的需求输入，不是真实用户业务确认",
+      "date": "2026-12-07",
+      "supports": "该示例的功能范围、环境条件与硬限制",
+      "limits": "只用于演示；不证明案例已实现或适合真实用户。"
+    },
+    {
+      "id": "C2",
+      "text": "开发机可以加载设计中使用的标准库模块。",
+      "type": "runtime",
+      "reference": "本次示例生成时实际执行 import csv、from pathlib import Path；输出：Python 3.13.2; import csv: OK; import pathlib: OK",
+      "date": "2026-12-07",
+      "supports": "本机具备 Python 和 csv、pathlib；这些模块无需第三方运行依赖。",
+      "limits": "只核对了开发机；未实现阅读清单，未测性能，也未核查其他电脑。"
+    },
+    {
+      "id": "C3",
+      "text": "对单人至多 500 条记录，先用本地 CSV 和一个命令行程序承担读写职责。",
+      "type": "business",
+      "reference": "依据 C1 的规模、离线与命令行要求作出的设计取舍",
+      "date": "2026-12-07",
+      "supports": "比较人工编辑与小程序的维护量和操作成本，不增加账号或服务。",
+      "limits": "设计判断；维护成本、速度和使用体验尚未通过案例实现验证。"
+    }
+  ],
+  "options": [
+    {
+      "id": "S1",
+      "title": "本地 CSV 加人工编辑",
+      "responsibilities": "使用本机文本编辑器维护 CSV，人工按状态查找、修改行，再另存 UTF-8 CSV。",
+      "tradeoffs": "无需案例程序；但行编号、转义、筛选和 500 条上限要靠人工维护，操作易错。",
+      "claims": [
+        "C1",
+        "C3"
+      ],
+      "constraint_checks": [
+        {
+          "constraint": "L1",
+          "status": "met",
+          "explanation": "文件与编辑器均限定在本机；不用在线编辑器和账号。"
+        },
+        {
+          "constraint": "L2",
+          "status": "met",
+          "explanation": "字段和操作可人工完成；CSV 转义和状态筛选成本高，不适合作为本轮推荐。"
+        },
+        {
+          "constraint": "L3",
+          "status": "met",
+          "explanation": "按单人和最多 500 行使用，不增加运行环境；上限靠人工保持。"
+        },
+        {
+          "constraint": "L4",
+          "status": "met",
+          "explanation": "只维护文字条目，不包含抓取、推荐或同步。"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "title": "Python 标准库命令行加本地 CSV",
+      "responsibilities": "一个本地程序处理输入、状态和数量规则，用 csv 模块读写本机清单和导出文件。",
+      "tradeoffs": "需要实现与维护一个小程序；可固定字段和规则，避免人工处理 CSV 转义，接受终端交互。",
+      "claims": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "constraint_checks": [
+        {
+          "constraint": "L1",
+          "status": "met",
+          "explanation": "架构只允许本地文件读写；未设计网络和账号组件，需在 T3 检查实际实现。"
+        },
+        {
+          "constraint": "L2",
+          "status": "met",
+          "explanation": "T1 定义字段，T2 实现三项清单操作，T3 验证 UTF-8 CSV 导出；现在是设计承诺而非已实现效果。"
+        },
+        {
+          "constraint": "L3",
+          "status": "met",
+          "explanation": "针对已装 Python 3.12+ 的 Windows 设计，单人使用并校验 500 条上限；开发机模块已核对，目标机和性能仍待验证。"
+        },
+        {
+          "constraint": "L4",
+          "status": "met",
+          "explanation": "输入来源只作为文字保存；职责中没有抓取、推荐或同步。"
+        }
+      ]
+    }
+  ],
+  "recommendation": "S2",
+  "workflow": "flowchart TD\n  A[打开本地清单] --> B{选择操作}\n  B --> C[新增标题与来源]\n  B --> D[按状态查看]\n  B --> E[按编号标为已读]\n  B --> F[导出 UTF-8 CSV]\n  C --> G[校验并保存本地文件]\n  E --> G\n  D --> H[在终端显示结果]\n  F --> I[写入用户指定的新文件]",
+  "architecture": "flowchart LR\n  U[单个使用者] --> CLI[命令行入口]\n  CLI --> Core[记录与状态规则]\n  Core --> CSV[标准库 CSV 读写]\n  CSV --> Store[本机清单文件]\n  CSV --> Export[本机导出文件]",
+  "tasks": [
+    {
+      "id": "T1",
+      "title": "确定 CSV 字段与输入规则",
+      "done_when": "确定 id、title、source、status 字段和未读/已读枚举；给出中文、逗号、引号样本及空标题、重复编号的处理方式。",
+      "depends_on": []
+    },
+    {
+      "id": "T2",
+      "title": "实现本地清单操作",
+      "done_when": "在临时本地文件完成新增、按状态查看、标已读；拒绝空标题和第 501 条；500 条带中文记录往返读写内容一致。",
+      "depends_on": [
+        "T1"
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "验证导出、写入失败与使用说明",
+      "done_when": "UTF-8 CSV 导出后重新读取字段一致；已有导出不静默覆盖；模拟写入失败保留原文件；检查无网络和账号依赖，并给出 Windows 命令示例。",
+      "depends_on": [
+        "T2"
+      ]
+    }
+  ],
+  "assumptions": [
+    "来源只是用户输入的文字，不会访问其中的 URL。",
+    "单个写入者使用清单；没有同时启动多个进程编辑的要求。"
+  ],
+  "open_questions": [
+    "用户以后是否需要批量导入或表格界面？均不影响本轮四项操作，留待后续使用反馈决定。"
+  ],
+  "analysis": {
+    "composition": "",
+    "purpose": "",
+    "scenarios": "",
+    "coverage": "",
+    "findings": []
+  },
+  "source": null,
+  "source_sha256": null,
+  "revision_reason": "按虚构需求完成两方案比较、限制声明、流程架构和实施拆解；不代表案例已实施或用户批准",
+  "changed_fields": [
+    "architecture",
+    "assumptions",
+    "boundaries",
+    "claims",
+    "constraints",
+    "goal",
+    "open_questions",
+    "options",
+    "recommendation",
+    "state",
+    "tasks",
+    "workflow"
+  ]
+}

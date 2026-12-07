@@ -1,0 +1,27 @@
+{
+  "samples": {
+    "reading-list": {
+      "revision": 2,
+      "zip_entries": 7,
+      "all_payload_hashes_match": true,
+      "archive_matches_saved_files": true
+    },
+    "audit-analysis": {
+      "revision": 2,
+      "zip_entries": 10,
+      "all_payload_hashes_match": true,
+      "archive_matches_saved_files": true
+    }
+  },
+  "broken_links": [],
+  "audit_source_hashes_still_match": true,
+  "local_links_checked": 38,
+  "core_sha256": {
+    "design_assistant/__init__.py": "435ffd429e74911f05564ca8eb30c7d58d0138f49e18cb5ddb652975ee316b50",
+    "design_assistant/__main__.py": "21991f423b2fdb452ec337a2d45215aeedf81690d532d31cdec1438174c9ab36",
+    "design_assistant/checks.py": "3400b209d04a4532d61649106860914b6e670ee1d6d276fb68c5f7af5f198df6",
+    "design_assistant/export.py": "768b7074076bc1c4e8c06cfded80628b5e98807fd92f1bad3e9f4b5cb1aa9f8e",
+    "design_assistant/records.py": "b22968f98aaffed2d6145611aa23fcb7cb25aff9aacb90aa520de711179e69d5",
+    "design_assistant/sources.py": "634cd20e5276f5a17df470db66f515e9f61ed748169660cf695a0e782c295a27"
+  }
+}

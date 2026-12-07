@@ -1,0 +1,26 @@
+{
+  "map": {
+    "actual_files": 501,
+    "boundary_line": "实际收录 500 个文件，跳过 0 项；达到边界：否。",
+    "omitted_file_present": false
+  },
+  "oversize": {
+    "brief_bytes": 1100000,
+    "record_bytes": 2200980,
+    "new": {
+      "returncode": 0,
+      "stdout": "{\n  \"ok\": true,\n  \"project\": \"C:\\\\Users\\\\cds\\\\AppData\\\\Local\\\\Temp\\\\design-assistant-independent-review-9g9sg85_\\\\boundary-repros\\\\large-record\",\n  \"status\": \"draft\",\n  \"message\": \"草稿已创建。由宿主模型填写 record.json，形成方案后运行 revise、check、pack。\"\n}\n",
+      "stderr": ""
+    },
+    "check": {
+      "returncode": 2,
+      "stdout": "",
+      "stderr": "错误：记录文件超过 2 MiB 上限。\n"
+    },
+    "revise": {
+      "returncode": 2,
+      "stdout": "",
+      "stderr": "错误：记录文件超过 2 MiB 上限。\n"
+    }
+  }
+}

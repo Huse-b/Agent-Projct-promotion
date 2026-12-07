@@ -1,0 +1,46 @@
+{
+  "zip_entries": [
+    "design.md",
+    "manifest.json",
+    "record.json",
+    "sources.md",
+    "versions/0001/design.md",
+    "versions/0001/record.json",
+    "versions/0001/sources.md",
+    "versions/0002/design.md",
+    "versions/0002/record.json",
+    "versions/0002/sources.md"
+  ],
+  "manifest_sha256_valid": true,
+  "manifest_covers_payload": true,
+  "source_code_not_archived": true,
+  "manifest": {
+    "schema_version": 1,
+    "title": "工时合计工具：旧项目只读分析（虚构示例）",
+    "revision": 2,
+    "created_at": "2026-12-07T01:20:12.301308+00:00",
+    "verification_scope": "结构、关联及文件完整性；不证明语义正确、业务确认或运行效果。",
+    "sha256": {
+      "design.md": "7ebef957bf029d16eaee4521a6607efd7df569fb430b41c13324f635aa3ba0d1",
+      "record.json": "c903d25bc5f6ee9c83f3da827e7a6bba5f751b3a0386f44fc408137e7cfdb9bb",
+      "sources.md": "d8b4a1a6fd5ccd44fe5a4024202826cc910a00b399e6c2b2212033893ec0aeb3",
+      "versions/0001/design.md": "5fc38ed6eefdebf1cb02c0c54e774010d273e87003ca2304964c06deba7e806f",
+      "versions/0001/record.json": "e0c633a039727f3a4e72cc8d6a468574b58513c0c496a329f576eb5db7355512",
+      "versions/0001/sources.md": "d8b4a1a6fd5ccd44fe5a4024202826cc910a00b399e6c2b2212033893ec0aeb3",
+      "versions/0002/design.md": "7ebef957bf029d16eaee4521a6607efd7df569fb430b41c13324f635aa3ba0d1",
+      "versions/0002/record.json": "c903d25bc5f6ee9c83f3da827e7a6bba5f751b3a0386f44fc408137e7cfdb9bb",
+      "versions/0002/sources.md": "d8b4a1a6fd5ccd44fe5a4024202826cc910a00b399e6c2b2212033893ec0aeb3"
+    }
+  },
+  "source_before": {
+    "README.md": "1281af78e7ec1d33374fd7ec3b4201dd9f401dd500575a160d8a5121c4f4baad",
+    "sum_hours.py": "078750fa573c57f9286d0683a8dce848efd2a6d2e26fb7a9050ff5e77ccb7388"
+  },
+  "source_after": {
+    "README.md": "1281af78e7ec1d33374fd7ec3b4201dd9f401dd500575a160d8a5121c4f4baad",
+    "sum_hours.py": "078750fa573c57f9286d0683a8dce848efd2a6d2e26fb7a9050ff5e77ccb7388"
+  },
+  "source_unchanged": true,
+  "project": "C:\\Users\\cds\\AppData\\Local\\Temp\\design-assistant-independent-review-9g9sg85_\\audit-record",
+  "zip": "C:\\Users\\cds\\AppData\\Local\\Temp\\design-assistant-independent-review-9g9sg85_\\audit-analysis.zip"
+}

@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "kind": "audit",
+  "state": "recommended",
+  "title": "工时合计工具：旧项目只读分析（虚构示例）",
+  "brief": "只读分析选定项目的构成、目的、用途、问题与改进。",
+  "revision": 2,
+  "created_at": "2026-12-07T01:19:26.514044+00:00",
+  "updated_at": "2026-12-07T01:20:11.440299+00:00",
+  "goal": "根据选定的 README 与源码说明构成、目的、用途、入口、数据流和可定位的问题，提供改进建议。",
+  "boundaries": "仅静态读取 examples/audit-source/ 两份文件；不运行或导入案例程序，不修改案例源码，不执行改进；用途没有真实业务确认。",
+  "constraints": [
+    {
+      "id": "L1",
+      "text": "保持案例只读，不运行目标项目。",
+      "claims": [
+        "C1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "只读分析选定项目的构成、目的、用途、问题与改进。",
+      "type": "user",
+      "reference": "创建命令提供的需求原话",
+      "date": "2026-12-07",
+      "supports": "用户提出的目标与要求",
+      "limits": "用户陈述，未核查实际能力。"
+    },
+    {
+      "id": "C2",
+      "text": "README 将该案例描述为工时合计：从命令行指定的 UTF-8 CSV 读取 hours 列并打印合计。",
+      "type": "source",
+      "reference": "examples/audit-source/README.md:1-5；SHA256 1281af78e7ec1d33374fd7ec3b4201dd9f401dd500575a160d8a5121c4f4baad",
+      "date": "2026-12-07",
+      "supports": "资料声明的目的与用途；项目明确是虚构只读分析样例。",
+      "limits": "只验证资料写了这些内容；未运行、未获真实业务确认。"
+    },
+    {
+      "id": "C3",
+      "text": "源码仅导入 csv、pathlib.Path 和 sys；total_hours 打开 UTF-8 文件，用 csv.DictReader 读取，逐行把 hours 转为 float 后求和；主入口把 sys.argv[1] 转成 Path 并打印结果。",
+      "type": "source",
+      "reference": "examples/audit-source/sum_hours.py:3-14；SHA256 078750fa573c57f9286d0683a8dce848efd2a6d2e26fb7a9050ff5e77ccb7388",
+      "date": "2026-12-07",
+      "supports": "文件、模块依赖、入口和数据流的静态构成；可推得本地 CSV 数值列求和用途。",
+      "limits": "未执行程序或读取业务 CSV；没有性能、精度、跨环境及运行依赖安装验证。"
+    },
+    {
+      "id": "C4",
+      "text": "主入口直接读取 sys.argv[1]，没有参数数量检查或帮助信息；缺少文件参数时，按 Python 序列索引规则将触发 IndexError。",
+      "type": "source",
+      "reference": "examples/audit-source/sum_hours.py:13-14",
+      "date": "2026-12-07",
+      "supports": "缺参时错误体验的具体源码问题与参数校验建议。",
+      "limits": "来自静态代码和 Python 语义判断，未运行复现；不推断实际用户使用频率。"
+    },
+    {
+      "id": "C5",
+      "text": "每条 CSV 记录直接读取 row[\"hours\"] 并转换 float；没有缺列、空值、非数字、文件读取异常的处理。",
+      "type": "source",
+      "reference": "examples/audit-source/sum_hours.py:8-10",
+      "date": "2026-12-07",
+      "supports": "输入不符合预期时缺少明确错误处理：缺少 hours 列可导致 KeyError，空值或非数字可导致 ValueError。",
+      "limits": "未运行 CSV 样本；没有业务资料说明是否允许空值、负数及应采用的精度和舍入口径。"
+    }
+  ],
+  "options": [],
+  "recommendation": null,
+  "workflow": "",
+  "architecture": "",
+  "tasks": [],
+  "assumptions": [
+    "用途只按案例说明与源码静态判断；没有实际业务确认。"
+  ],
+  "open_questions": [
+    "如果后续获得案例实施授权，再确认空值、负值、精度和舍入口径；这不阻塞本次只读分析交付。"
+  ],
+  "analysis": {
+    "composition": "目录仅 README.md（说明）与 sum_hours.py（14 行入口程序）。代码导入 csv、pathlib.Path、sys；当前两份文件内没有第三方依赖声明、部署配置或其他模块。入口在 sum_hours.py:13-14，核心函数在 8-10。依据 C2、C3。",
+    "purpose": "按 README.md:3 的资料描述，该虚构工具把 UTF-8 CSV 的 hours 数值列合计后打印。源码路径与这一描述一致；没有真实业务方目的确认，不能据此认定适用于工资、计费或工时审批。依据 C2、C3。",
+    "scenarios": "可以支持准备好包含 hours 列的本地 UTF-8 CSV 后，从命令行指定文件进行单次合计的简单场景。数据流是命令行路径 → Path.open → csv.DictReader → float(hours) → sum → 标准输出；这是静态可见用途，未实测运行效果。依据 C2、C3。",
+    "coverage": "本轮只读了 examples/audit-source/README.md:1-5 和 sum_hours.py:1-14；扫描地图实际收录 2 个文件、跳过 0 项、未达到边界。未运行或导入案例程序，未提供 CSV 样本或业务资料，未检查部署、真实运行环境、性能或精度。来源 SHA256 见 C2、C3；扫描默认上限 500 文件、8 层目录，发现用摘录单文件 128 KiB，仍不代表完整安全审计。",
+    "findings": [
+      {
+        "text": "入口未验证必需的 CSV 路径参数；无参数启动会在 sys.argv[1] 处触发 IndexError，缺少可操作的使用提示。",
+        "claims": [
+          "C4"
+        ],
+        "suggestion": "若实际维护此案例，增加参数校验或 argparse 帮助，并给出必需路径参数的错误信息。这里只提出建议，不改源码、不运行案例。"
+      },
+      {
+        "text": "CSV 读取和数值转换没有输入异常处理，缺少 hours 列、空值或非数字时不能给出字段或行号说明。",
+        "claims": [
+          "C5"
+        ],
+        "suggestion": "先与使用者确认字段和空值规则，再验证 hours 列、逐行转换及文件读取错误，并返回有位置的中文或项目约定错误；精度、负值和舍入是否需要限制尚无业务依据。"
+      }
+    ]
+  },
+  "source": "D:\\Agent-Project promotion\\examples\\audit-source",
+  "source_sha256": "d8b4a1a6fd5ccd44fe5a4024202826cc910a00b399e6c2b2212033893ec0aeb3",
+  "revision_reason": "补齐基于两份源码资料的静态分析和证据；保持目标只读、未运行",
+  "changed_fields": [
+    "analysis",
+    "assumptions",
+    "boundaries",
+    "claims",
+    "constraints",
+    "goal",
+    "open_questions",
+    "state",
+    "title"
+  ]
+}

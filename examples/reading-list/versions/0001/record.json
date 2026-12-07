@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "kind": "new",
+  "state": "clarifying",
+  "title": "个人阅读清单（虚构设计示例）",
+  "brief": "我需要在 Windows 电脑上维护个人阅读清单，记录标题、来源文字、未读/已读状态，能新增、按状态查看、标为已读、导出 UTF-8 CSV。只给我一个人用，最多 500 条。数据只保存在本地，不联网、不登录。电脑已装 Python 3.12 或更高版本，愿意使用命令行。首版不做自动抓取、推荐或同步。\n\n这是项目设计助手的虚构示例需求，用于展示设计记录与交接，不代表真实用户的业务确认。\n",
+  "revision": 1,
+  "created_at": "2026-12-07T01:16:23.977370+00:00",
+  "updated_at": "2026-12-07T01:16:23.977370+00:00",
+  "goal": "",
+  "boundaries": "",
+  "constraints": [],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "我需要在 Windows 电脑上维护个人阅读清单，记录标题、来源文字、未读/已读状态，能新增、按状态查看、标为已读、导出 UTF-8 CSV。只给我一个人用，最多 500 条。数据只保存在本地，不联网、不登录。电脑已装 Python 3.12 或更高版本，愿意使用命令行。首版不做自动抓取、推荐或同步。\n\n这是项目设计助手的虚构示例需求，用于展示设计记录与交接，不代表真实用户的业务确认。\n",
+      "type": "user",
+      "reference": "创建命令提供的需求原话",
+      "date": "2026-12-07",
+      "supports": "用户提出的目标与要求",
+      "limits": "用户陈述，未核查实际能力。"
+    }
+  ],
+  "options": [],
+  "recommendation": null,
+  "workflow": "",
+  "architecture": "",
+  "tasks": [],
+  "assumptions": [],
+  "open_questions": [],
+  "analysis": {
+    "composition": "",
+    "purpose": "",
+    "scenarios": "",
+    "coverage": "",
+    "findings": []
+  },
+  "source": null,
+  "source_sha256": null,
+  "revision_reason": "首次记录",
+  "changed_fields": []
+}

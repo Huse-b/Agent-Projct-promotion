@@ -1,0 +1,60 @@
+{
+  "audit": {
+    "args": [
+      "D:\\conda\\python.exe",
+      "-m",
+      "design_assistant",
+      "audit",
+      "D:\\Agent-Project promotion\\examples\\audit-source",
+      "--output",
+      "C:\\Users\\cds\\AppData\\Local\\Temp\\design-assistant-independent-review-9g9sg85_\\audit-record",
+      "--json"
+    ],
+    "returncode": 0,
+    "stdout": "{\n  \"ok\": true,\n  \"project\": \"C:\\\\Users\\\\cds\\\\AppData\\\\Local\\\\Temp\\\\design-assistant-independent-review-9g9sg85_\\\\audit-record\",\n  \"status\": \"draft\",\n  \"message\": \"草稿已创建。由宿主模型填写 record.json，形成方案后运行 revise、check、pack。\"\n}\n",
+    "stderr": ""
+  },
+  "revise": {
+    "args": [
+      "D:\\conda\\python.exe",
+      "-m",
+      "design_assistant",
+      "revise",
+      "C:\\Users\\cds\\AppData\\Local\\Temp\\design-assistant-independent-review-9g9sg85_\\audit-record",
+      "--reason",
+      "补齐基于两份源码资料的静态分析和证据；保持目标只读、未运行",
+      "--json"
+    ],
+    "returncode": 0,
+    "stdout": "{\n  \"ok\": true,\n  \"revision\": 2,\n  \"message\": \"已保存版本 2，原版本保留。\"\n}\n",
+    "stderr": ""
+  },
+  "check": {
+    "args": [
+      "D:\\conda\\python.exe",
+      "-m",
+      "design_assistant",
+      "check",
+      "C:\\Users\\cds\\AppData\\Local\\Temp\\design-assistant-independent-review-9g9sg85_\\audit-record",
+      "--json"
+    ],
+    "returncode": 0,
+    "stdout": "{\n  \"ok\": true,\n  \"errors\": [],\n  \"scope\": \"仅检查结构和关联，未判断方案语义或验证运行效果。\"\n}\n",
+    "stderr": ""
+  },
+  "pack": {
+    "args": [
+      "D:\\conda\\python.exe",
+      "-m",
+      "design_assistant",
+      "pack",
+      "C:\\Users\\cds\\AppData\\Local\\Temp\\design-assistant-independent-review-9g9sg85_\\audit-record",
+      "--output",
+      "C:\\Users\\cds\\AppData\\Local\\Temp\\design-assistant-independent-review-9g9sg85_\\audit-analysis.zip",
+      "--json"
+    ],
+    "returncode": 0,
+    "stdout": "{\n  \"ok\": true,\n  \"output\": \"C:\\\\Users\\\\cds\\\\AppData\\\\Local\\\\Temp\\\\design-assistant-independent-review-9g9sg85_\\\\audit-analysis.zip\",\n  \"message\": \"设计包已导出，包含原始版本和 SHA256 清单。\"\n}\n",
+    "stderr": ""
+  }
+}

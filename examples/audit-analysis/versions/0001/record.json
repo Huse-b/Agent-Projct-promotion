@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "kind": "audit",
+  "state": "clarifying",
+  "title": "audit-source",
+  "brief": "只读分析选定项目的构成、目的、用途、问题与改进。",
+  "revision": 1,
+  "created_at": "2026-12-07T01:19:26.514044+00:00",
+  "updated_at": "2026-12-07T01:19:26.514044+00:00",
+  "goal": "",
+  "boundaries": "",
+  "constraints": [],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "只读分析选定项目的构成、目的、用途、问题与改进。",
+      "type": "user",
+      "reference": "创建命令提供的需求原话",
+      "date": "2026-12-07",
+      "supports": "用户提出的目标与要求",
+      "limits": "用户陈述，未核查实际能力。"
+    }
+  ],
+  "options": [],
+  "recommendation": null,
+  "workflow": "",
+  "architecture": "",
+  "tasks": [],
+  "assumptions": [],
+  "open_questions": [],
+  "analysis": {
+    "composition": "",
+    "purpose": "",
+    "scenarios": "",
+    "coverage": "",
+    "findings": []
+  },
+  "source": "D:\\Agent-Project promotion\\examples\\audit-source",
+  "source_sha256": "d8b4a1a6fd5ccd44fe5a4024202826cc910a00b399e6c2b2212033893ec0aeb3",
+  "revision_reason": "首次记录",
+  "changed_fields": []
+}

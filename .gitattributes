@@ -1,0 +1,2 @@
+# Preserve SHA256-linked evidence, source records, and ZIP payloads byte for byte.
+* -text
