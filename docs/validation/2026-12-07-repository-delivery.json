@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-07",
+  "repository": "https://github.com/Huse-b/Agent-Projct-promotion",
+  "branch": "main",
+  "source_commit": "a9b04aa77783d7c9064b81f427678fa256fc9af8",
+  "verified_remote_source_commit": "a9b04aa77783d7c9064b81f427678fa256fc9af8",
+  "parent_commit": "6a20470b3a41132b380f07450ca5003a44881c93",
+  "remote_verification": "GitHub API read of branches/main after successful git push",
+  "source_tree": "280b5550af1df6e0635c27a1cbdad820fe44286b",
+  "tracked_files": 102,
+  "all_source_files_match_verified_snapshot": true,
+  "remote_license_preserved": true,
+  "debug_log_and_caches_excluded": true,
+  "frozen_spec_sha256": "4056fb1764d1b1652ee9f2c1df02be64cd77d97708874d44f3dace902aaa4428",
+  "test_command": "python -m unittest discover -s tests -v",
+  "tests": {
+    "total": 28,
+    "passed": 27,
+    "skipped": 1,
+    "failed": 0,
+    "skip_reason": "Windows does not permit creating the file symlink in this environment."
+  },
+  "line_endings": ".gitattributes disables automatic text conversion to preserve evidence bytes.",
+  "scope": "Current verified local core, project rules, design history, stage reports, tests, and example packs."
+}
